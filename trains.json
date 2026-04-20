@@ -1,0 +1,113 @@
+[
+  {
+    "id": "12301",
+    "number": "12301",
+    "name": "Howrah Rajdhani Express",
+    "type": "Rajdhani",
+    "from": "Howrah Junction",
+    "to": "New Delhi",
+    "currentStopIndex": 2,
+    "delayMinutes": 12,
+    "progressPercent": 45,
+    "lastUpdated": "2026-04-20T08:30:00.000Z",
+    "coordinates": { "lat": 25.5941, "lng": 85.1376 },
+    "route": [
+      { "name": "Howrah Junction", "code": "HWH", "scheduledArrival": "17:05", "scheduledDeparture": "17:05", "distanceKm": 0, "lat": 22.5839, "lng": 88.3419 },
+      { "name": "Dhanbad Junction", "code": "DHN", "scheduledArrival": "20:35", "scheduledDeparture": "20:40", "distanceKm": 259, "lat": 23.7957, "lng": 86.4304 },
+      { "name": "Gaya Junction", "code": "GAYA", "scheduledArrival": "22:57", "scheduledDeparture": "23:00", "distanceKm": 435, "lat": 24.7955, "lng": 85.0002 },
+      { "name": "Patna Junction", "code": "PNBE", "scheduledArrival": "00:25", "scheduledDeparture": "00:30", "distanceKm": 551, "lat": 25.5941, "lng": 85.1376 },
+      { "name": "Mughal Sarai Junction", "code": "MGS", "scheduledArrival": "02:30", "scheduledDeparture": "02:35", "distanceKm": 698, "lat": 25.2799, "lng": 83.1162 },
+      { "name": "Allahabad Junction", "code": "ALD", "scheduledArrival": "04:00", "scheduledDeparture": "04:05", "distanceKm": 806, "lat": 25.4358, "lng": 81.8463 },
+      { "name": "Kanpur Central", "code": "CNB", "scheduledArrival": "05:55", "scheduledDeparture": "06:00", "distanceKm": 992, "lat": 26.4499, "lng": 80.3319 },
+      { "name": "New Delhi", "code": "NDLS", "scheduledArrival": "10:00", "scheduledDeparture": "10:00", "distanceKm": 1441, "lat": 28.6448, "lng": 77.2167 }
+    ]
+  },
+  {
+    "id": "12951",
+    "number": "12951",
+    "name": "Mumbai Rajdhani Express",
+    "type": "Rajdhani",
+    "from": "Mumbai Central",
+    "to": "New Delhi",
+    "currentStopIndex": 1,
+    "delayMinutes": 0,
+    "progressPercent": 20,
+    "lastUpdated": "2026-04-20T09:00:00.000Z",
+    "coordinates": { "lat": 22.3072, "lng": 73.1812 },
+    "route": [
+      { "name": "Mumbai Central", "code": "MMCT", "scheduledArrival": "17:00", "scheduledDeparture": "17:00", "distanceKm": 0, "lat": 18.9698, "lng": 72.8194 },
+      { "name": "Surat", "code": "ST", "scheduledArrival": "19:36", "scheduledDeparture": "19:38", "distanceKm": 263, "lat": 21.1702, "lng": 72.8311 },
+      { "name": "Vadodara Junction", "code": "BRC", "scheduledArrival": "20:55", "scheduledDeparture": "21:00", "distanceKm": 392, "lat": 22.3072, "lng": 73.1812 },
+      { "name": "Ahmedabad Junction", "code": "ADI", "scheduledArrival": "22:05", "scheduledDeparture": "22:20", "distanceKm": 492, "lat": 23.0225, "lng": 72.5714 },
+      { "name": "Ratlam Junction", "code": "RTM", "scheduledArrival": "01:20", "scheduledDeparture": "01:22", "distanceKm": 729, "lat": 23.3315, "lng": 75.0367 },
+      { "name": "Kota Junction", "code": "KOTA", "scheduledArrival": "03:45", "scheduledDeparture": "03:50", "distanceKm": 989, "lat": 25.1802, "lng": 75.8330 },
+      { "name": "Mathura Junction", "code": "MTJ", "scheduledArrival": "06:40", "scheduledDeparture": "06:42", "distanceKm": 1256, "lat": 27.4924, "lng": 77.6737 },
+      { "name": "New Delhi", "code": "NDLS", "scheduledArrival": "08:35", "scheduledDeparture": "08:35", "distanceKm": 1384, "lat": 28.6448, "lng": 77.2167 }
+    ]
+  },
+  {
+    "id": "22691",
+    "number": "22691",
+    "name": "Rajdhani Express (KSR Bengaluru)",
+    "type": "Rajdhani",
+    "from": "KSR Bengaluru",
+    "to": "Hazrat Nizamuddin",
+    "currentStopIndex": 3,
+    "delayMinutes": 35,
+    "progressPercent": 60,
+    "lastUpdated": "2026-04-20T07:45:00.000Z",
+    "coordinates": { "lat": 17.3840, "lng": 78.4564 },
+    "route": [
+      { "name": "KSR Bengaluru City", "code": "SBC", "scheduledArrival": "20:00", "scheduledDeparture": "20:00", "distanceKm": 0, "lat": 12.9716, "lng": 77.5946 },
+      { "name": "Dharmavaram Junction", "code": "DMM", "scheduledArrival": "22:48", "scheduledDeparture": "22:50", "distanceKm": 190, "lat": 14.4182, "lng": 77.7187 },
+      { "name": "Guntakal Junction", "code": "GTL", "scheduledArrival": "00:10", "scheduledDeparture": "00:20", "distanceKm": 272, "lat": 15.1712, "lng": 77.3725 },
+      { "name": "Hyderabad Deccan", "code": "HYB", "scheduledArrival": "03:45", "scheduledDeparture": "04:00", "distanceKm": 510, "lat": 17.3840, "lng": 78.4564 },
+      { "name": "Nagpur Junction", "code": "NGP", "scheduledArrival": "08:00", "scheduledDeparture": "08:10", "distanceKm": 837, "lat": 21.1458, "lng": 79.0882 },
+      { "name": "Bhopal Junction", "code": "BPL", "scheduledArrival": "13:10", "scheduledDeparture": "13:20", "distanceKm": 1186, "lat": 23.2599, "lng": 77.4126 },
+      { "name": "Agra Cantt", "code": "AGC", "scheduledArrival": "18:32", "scheduledDeparture": "18:35", "distanceKm": 1561, "lat": 27.1767, "lng": 78.0081 },
+      { "name": "Hazrat Nizamuddin", "code": "NZM", "scheduledArrival": "20:30", "scheduledDeparture": "20:30", "distanceKm": 1680, "lat": 28.5667, "lng": 77.2500 }
+    ]
+  },
+  {
+    "id": "12002",
+    "number": "12002",
+    "name": "Bhopal Shatabdi Express",
+    "type": "Shatabdi",
+    "from": "New Delhi",
+    "to": "Habibganj",
+    "currentStopIndex": 2,
+    "delayMinutes": 5,
+    "progressPercent": 55,
+    "lastUpdated": "2026-04-20T10:15:00.000Z",
+    "coordinates": { "lat": 26.4499, "lng": 80.3319 },
+    "route": [
+      { "name": "New Delhi", "code": "NDLS", "scheduledArrival": "06:00", "scheduledDeparture": "06:00", "distanceKm": 0, "lat": 28.6448, "lng": 77.2167 },
+      { "name": "Agra Cantt", "code": "AGC", "scheduledArrival": "07:58", "scheduledDeparture": "08:00", "distanceKm": 195, "lat": 27.1767, "lng": 78.0081 },
+      { "name": "Gwalior Junction", "code": "GWL", "scheduledArrival": "09:08", "scheduledDeparture": "09:10", "distanceKm": 305, "lat": 26.2210, "lng": 78.1780 },
+      { "name": "Jhansi Junction", "code": "JHS", "scheduledArrival": "10:25", "scheduledDeparture": "10:35", "distanceKm": 403, "lat": 25.4484, "lng": 78.5685 },
+      { "name": "Bina Junction", "code": "BINA", "scheduledArrival": "12:05", "scheduledDeparture": "12:07", "distanceKm": 526, "lat": 24.1688, "lng": 78.1358 },
+      { "name": "Habibganj", "code": "HBJ", "scheduledArrival": "14:00", "scheduledDeparture": "14:00", "distanceKm": 699, "lat": 23.2426, "lng": 77.4341 }
+    ]
+  },
+  {
+    "id": "12259",
+    "number": "12259",
+    "name": "Sealdah Duronto Express",
+    "type": "Duronto",
+    "from": "Sealdah",
+    "to": "New Delhi",
+    "currentStopIndex": 0,
+    "delayMinutes": 0,
+    "progressPercent": 10,
+    "lastUpdated": "2026-04-20T11:00:00.000Z",
+    "coordinates": { "lat": 22.5697, "lng": 88.3697 },
+    "route": [
+      { "name": "Sealdah", "code": "SDAH", "scheduledArrival": "22:45", "scheduledDeparture": "22:45", "distanceKm": 0, "lat": 22.5697, "lng": 88.3697 },
+      { "name": "Asansol Junction", "code": "ASN", "scheduledArrival": "01:24", "scheduledDeparture": "01:26", "distanceKm": 200, "lat": 23.6899, "lng": 86.9660 },
+      { "name": "Gomoh Junction", "code": "GMO", "scheduledArrival": "02:11", "scheduledDeparture": "02:13", "distanceKm": 239, "lat": 23.8738, "lng": 86.1495 },
+      { "name": "Gaya Junction", "code": "GAYA", "scheduledArrival": "04:15", "scheduledDeparture": "04:17", "distanceKm": 417, "lat": 24.7955, "lng": 85.0002 },
+      { "name": "Mughalsarai", "code": "MGS", "scheduledArrival": "06:08", "scheduledDeparture": "06:10", "distanceKm": 571, "lat": 25.2799, "lng": 83.1162 },
+      { "name": "New Delhi", "code": "NDLS", "scheduledArrival": "10:00", "scheduledDeparture": "10:00", "distanceKm": 1454, "lat": 28.6448, "lng": 77.2167 }
+    ]
+  }
+]
